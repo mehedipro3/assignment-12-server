@@ -79,6 +79,7 @@ async function run() {
       const result = await productsCollection.findOne(query);
       res.send(result);
     });
+    
 
     // contactUs
     app.post("/contactUs", async (req, res) => {
@@ -86,6 +87,7 @@ async function run() {
       const result = await contactUsCollection.insertOne(user);
       res.send(result);
     });
+
     // comments
     app.post("/comments", async (req, res) => {
       const user = req.body;
